@@ -1,5 +1,35 @@
 # Changelog
 
+## 2026-11-30
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `nixpkgs` | `2786a2a7` (2026-11-21) | `e713fda5` (2026-11-29) | [diff](https://github.com/nixos/nixpkgs/compare/2786a2a72088ecf32aea5b3ec52099e6a7cff78f...e713fda5ec9fad59317d86214b1ee646a11896ea) |
+
+### Package versions
+
+| Package | Before | After |
+|---------|--------|-------|
+| `bat` | 0.26.1 | 0.27.0 |
+| `bind` | 9.20.30 | 9.20.31 |
+| `bootvine` | 0.1.5 | 0.1.6 |
+| `dbus` | 1.16.2 | 1.16.4 |
+| `dhcpcd` | 10.3.2 | 10.5.2 |
+| `git` | 2.56.0 | 2.56.1 |
+| `iproute2` | 7.2.0 | 7.3.0 |
+| `libressl` | 4.3.2 | 4.4.1 |
+| `ncdu` | 2.12.0 | 2.13.0 |
+| `nh` | 4.5.0 | 4.5.2 |
+| `nixos-firewall-tool` | 26.11 | 27.05 |
+| `nixos-option` | 26.11 | 27.05 |
+| `nixos-rebuild-ng` | 26.11 | 27.05 |
+| `openssh` | 10.6p1 | 10.6p2 |
+| `ripgrep` | 15.2.0 | 16.0.0 |
+| `rsync` | 3.5.0 | 3.5.2 |
+| `systemd` | 262 | 262.2 |
+
 ## 2026-11-24
 
 ### Flake inputs
