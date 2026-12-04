@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026-12-03
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `nixpkgs` | `e713fda5` (2026-11-29) | `c5553051` (2026-12-01) | [diff](https://github.com/nixos/nixpkgs/compare/e713fda5ec9fad59317d86214b1ee646a11896ea...c555305170f8bdcc9d420912c04cdf3d6d61d08c) |
+| `sops-nix` | `d5abe5e5` (2026-11-23) | `d797e27c` (2026-12-03) | [diff](https://github.com/Mic92/sops-nix/compare/d5abe5e53200ad48254e8e6bd95e6cef94e66577...d797e27c9d03344ffafabb8552549441517b04df) |
+
+### Package versions
+
+| Package | Before | After |
+|---------|--------|-------|
+| `bootvine` | 0.1.6 | 0.2.0 |
+| `podman` | 6.1.4 | 6.2.1 |
+| `podman-docker-compat` | 6.1.4 | 6.2.1 |
+
 ## 2026-12-01
 
 ### Flake inputs
