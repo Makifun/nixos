@@ -3,7 +3,7 @@ let
   hostname = config.networking.hostName;
   plexBase = "/${hostname}/${hostname}/plex";
   # renovate: datasource=docker depName=linuxserver/plex
-  plexTag = "version-1.43.5.11079-b3b13e506";
+  plexTag = "version-1.43.6.11212-fa660d0cd";
 in
 {
   systemd.tmpfiles.rules = [
