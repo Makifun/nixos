@@ -6,7 +6,7 @@
 }:
 let
   # renovate: datasource=docker depName=ghcr.io/athennamind/opnsense-exporter
-  exporterTag = "0.0.22";
+  exporterTag = "0.0.23";
 in
 {
   sops.secrets.opnsense-api-key = {
