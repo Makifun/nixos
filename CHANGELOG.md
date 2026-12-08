@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-08
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `disko` | `b4b178f3` (2026-11-30) | `4c531161` (2026-12-07) | [diff](https://github.com/nix-community/disko/compare/b4b178f363e2e301a6137d734414b1c0182690aa...4c5311618475463ea759d4a6f8db95e135e665e4) |
+| `sops-nix` | `d797e27c` (2026-12-03) | `c60841d5` (2026-12-05) | [diff](https://github.com/Mic92/sops-nix/compare/d797e27c9d03344ffafabb8552549441517b04df...c60841d57ffe90c58b845298e873b63cca15afdd) |
+
+### Package versions
+
+_No version changes._
+
 ## 2026-12-07
 
 _Only transitive/non-GitHub inputs changed — see `flake.lock` diff._
