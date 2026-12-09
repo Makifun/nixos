@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026-12-09
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `nixpkgs` | `c5553051` (2026-12-01) | `f13cc226` (2026-12-06) | [diff](https://github.com/nixos/nixpkgs/compare/c555305170f8bdcc9d420912c04cdf3d6d61d08c...f13cc2263db2091fb4650f8029eb334455cbde33) |
+
+### Package versions
+
+| Package | Before | After |
+|---------|--------|-------|
+| `grafana` | 13.3.1 | 13.3.2 |
+| `nmap` | 7.991 | 7.993 |
+| `screen` | 5.0.2 | 5.0.3 |
+| `zfs-user` | 2.4.4 | 2.4.5 |
+
 ## 2026-12-08
 
 ### Flake inputs
