@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-12
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `disko` | `4c531161` (2026-12-07) | `e1bafa5e` (2026-12-10) | [diff](https://github.com/nix-community/disko/compare/4c5311618475463ea759d4a6f8db95e135e665e4...e1bafa5eb173b5449fd61e5cb39ec175418fb15e) |
+| `nixpkgs` | `f13cc226` (2026-12-06) | `a349d4b3` (2026-12-09) | [diff](https://github.com/nixos/nixpkgs/compare/f13cc2263db2091fb4650f8029eb334455cbde33...a349d4b3ce421fa2a68b233bf13609665ebf0884) |
+
+### Package versions
+
+| Package | Before | After |
+|---------|--------|-------|
+| `bootvine` | 0.2.0 | 0.4.0 |
+
 ## 2026-12-09
 
 ### Flake inputs
