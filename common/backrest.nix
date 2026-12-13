@@ -11,7 +11,7 @@ let
   backrestPort = 9898;
   backrestBase = "/${hostname}/${hostname}/backrest";
   # renovate: datasource=docker depName=ghcr.io/garethgeorge/backrest
-  backrestTag = "v1.14.1";
+  backrestTag = "v1.15.1";
 
   # Central backup schedule — each host gets a distinct prune hour (local) and
   # a distinct minute for the hourly backup, so the hosts never hit S3 at the
