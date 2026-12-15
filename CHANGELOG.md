@@ -1,5 +1,32 @@
 # Changelog
 
+## 2026-12-15
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `disko` | `e1bafa5e` (2026-12-10) | `6a4d8dfe` (2026-12-14) | [diff](https://github.com/nix-community/disko/compare/e1bafa5eb173b5449fd61e5cb39ec175418fb15e...6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb) |
+| `nixpkgs` | `a349d4b3` (2026-12-09) | `39b5f66b` (2026-12-13) | [diff](https://github.com/nixos/nixpkgs/compare/a349d4b3ce421fa2a68b233bf13609665ebf0884...39b5f66b5e5b20ccd09f8bb68dfb44126068fe94) |
+
+### Package versions
+
+| Package | Before | After |
+|---------|--------|-------|
+| `dhcpcd` | 10.5.2 | 10.5.3 |
+| `fontconfig` | 2.18.3 | 2.18.4 |
+| `getconf-glibc` | 2.44-57 | 2.44-79 |
+| `getent-glibc` | 2.44-57 | 2.44-79 |
+| `glibc` | 2.44-57 | 2.44-79 |
+| `glibc-locales` | 2.44-57 | 2.44-79 |
+| `grafana` | 13.3.2 | 13.4.0 |
+| `linux-pam` | 1.7.2 | 1.7.3 |
+| `nixos-rebuild` | _(new)_ | 27.05 |
+| `nixos-rebuild-ng` | 27.05 | _(removed)_ |
+| `shadow` | 4.20.3 | 4.20.4 |
+| `sqlite` | 3.54.0 | 3.54.1 |
+| `zstd` | 1.5.7 | 1.6.0 |
+
 ## 2026-12-14
 
 _Only transitive/non-GitHub inputs changed — see `flake.lock` diff._
