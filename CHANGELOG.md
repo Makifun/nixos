@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-16
+
+_Only transitive/non-GitHub inputs changed — see `flake.lock` diff._
+
+### Package versions
+
+| Package | Before | After |
+|---------|--------|-------|
+| `bootvine` | 0.4.0 | 0.5.0 |
+
 ## 2026-12-15
 
 ### Flake inputs
