@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-17
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `nixpkgs` | `39b5f66b` (2026-12-13) | `0e38b80e` (2026-12-15) | [diff](https://github.com/nixos/nixpkgs/compare/39b5f66b5e5b20ccd09f8bb68dfb44126068fe94...0e38b80e89954d74990f056730ca713b6d95cdd6) |
+
+### Package versions
+
+_No version changes._
+
 ## 2026-12-16
 
 _Only transitive/non-GitHub inputs changed — see `flake.lock` diff._
