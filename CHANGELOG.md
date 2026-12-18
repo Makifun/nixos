@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-18
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `disko` | `6a4d8dfe` (2026-12-14) | `a4a30114` (2026-12-17) | [diff](https://github.com/nix-community/disko/compare/6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb...a4a30114d91417e1cb2e211418eb8a952cbfd760) |
+| `nixpkgs` | `0e38b80e` (2026-12-15) | `23bf3288` (2026-12-16) | [diff](https://github.com/nixos/nixpkgs/compare/0e38b80e89954d74990f056730ca713b6d95cdd6...23bf3288d87fd6d46b0f2ef6e7050b770839f5d6) |
+
+### Package versions
+
+_No version changes._
+
 ## 2026-12-17
 
 ### Flake inputs
