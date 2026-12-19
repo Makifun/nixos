@@ -122,7 +122,7 @@ let
 
     # playma
     backrest-playma = http "playma" "Backrest (playma)" "http://${hosts.playma}:9898/" { };
-    jellyfin = http "playma" "Jellyfin" "https://jellyfin.${domain}/health" { };
+    #jellyfin = http "playma" "Jellyfin" "https://jellyfin.${domain}/health" { };
     plex = http "playma" "Plex" "https://${hosts.playma}:32400/identity" { ignore_tls = true; };
     rclone-playma = http "playma" "rclone (playma)" "http://${hosts.playma}:6969/" { };
 
