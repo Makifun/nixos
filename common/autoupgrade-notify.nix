@@ -19,6 +19,7 @@
     description = "Gotify notification for nixos-upgrade (%i)";
     serviceConfig = {
       Type = "oneshot";
+      TimeoutStartSec = "5min";
       LoadCredential = "token:${config.sops.secrets.nixos-upgrade-gotify-token.path}";
       Environment = "STATUS=%i";
     };
@@ -47,10 +48,19 @@
 
       $journal"
             fi
-            curl -fsS -X POST "https://gotify.${baseFacts.domainName}/message?token=$token" \
-              -F "title=$title" \
-              -F "message=$msg" \
-              -F "priority=$prio"
+            # Gotify may still be restarting after the switch (502 via Traefik).
+            attempt=1
+            while [ "$attempt" -le 12 ]; do
+              if curl -fsS -X POST "https://gotify.${baseFacts.domainName}/message?token=$token" \
+                -F "title=$title" \
+                -F "message=$msg" \
+                -F "priority=$prio"; then
+                exit 0
+              fi
+              attempt=$((attempt + 1))
+              [ "$attempt" -le 12 ] && sleep 10
+            done
+            exit 1
     '';
   };
 }
