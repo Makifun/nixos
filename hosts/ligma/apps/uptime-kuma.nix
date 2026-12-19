@@ -149,7 +149,6 @@ let
     qui = sugmaApp "Qui" "qui" "/api/version" (code "403");
     radarr = sugmaApp "Radarr" "radarr" "/api/v3/system/status" (code "401");
     radarr4k = sugmaApp "Radarr 4K" "radarr4k" "/api/v3/system/status" (code "401");
-    romm = sugmaApp "RomM" "romm" "/api/heartbeat" { };
     s3manager-garage = outpost "sugma" "S3 Manager (Garage)" "s3manager-garage";
     s3manager-offsite = outpost "sugma" "S3 Manager (Offsite)" "s3manager-offsite";
     seerr = sugmaApp "Seerr" "seerr" "/api/v1/status" { };
