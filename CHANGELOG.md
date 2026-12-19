@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-19
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `impermanence` | `fa627f4c` (2026-10-23) | `2d2055b7` (2026-12-18) | [diff](https://github.com/nix-community/impermanence/compare/fa627f4c8b8e92f58f58a73d99ee4e1304e64eb2...2d2055b71d42671d37737ca52deb45851d4ed51b) |
+
+### Package versions
+
+_No version changes._
+
 ## 2026-12-18
 
 ### Flake inputs
