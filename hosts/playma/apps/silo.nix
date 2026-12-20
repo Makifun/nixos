@@ -27,9 +27,9 @@ let
             issuer_url: https://auth.${baseFacts.domainName}/application/o/silo/
             client_id: silo
             client_secret: { fromEnv: SILO_OIDC_CLIENT_SECRET }
-            scopes: openid profile email
+            scopes: openid profile email groups
           access:
-            admin_groups: ""
+            admin_groups: silo-admins
         auth_binding:
           capability_id: oidc
           enabled: true
