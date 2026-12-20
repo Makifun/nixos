@@ -6,7 +6,7 @@
 let
   hostname = config.networking.hostName;
   # renovate: datasource=docker depName=ghcr.io/linuxserver/socket-proxy
-  socketProxyTag = "3.4.9-r0-ls109";
+  socketProxyTag = "3.4.10-r0-ls110";
 in
 {
   virtualisation.oci-containers.containers.docker-socket-proxy = {
