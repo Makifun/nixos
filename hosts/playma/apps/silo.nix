@@ -2,6 +2,7 @@
   baseFacts,
   config,
   hosts,
+  lib,
   pkgs,
   ...
 }:
@@ -59,7 +60,7 @@ in
   systemd.services.podman-silo = {
     after = [ "rclone-cloud.service" ];
     bindsTo = [ "rclone-cloud.service" ];
-    serviceConfig.TimeoutStopSec = "150s";
+    serviceConfig.TimeoutStopSec = lib.mkForce "150s";
   };
 
   virtualisation.oci-containers.containers.silo = {
