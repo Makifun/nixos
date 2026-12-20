@@ -188,24 +188,36 @@
             };
           }
           {
-            "Jellyfin" = {
-              icon = "/images/jellyfin.png";
-              href = "https://jellyfin.${baseFacts.domainName}";
+            "Silo" = {
+              icon = "/images/silo-server.png";
+              href = "https://silo.${baseFacts.domainName}";
               server = "playma";
-              container = "jellyfin";
+              container = "silo";
               widget = {
-                type = "jellyfin";
-                version = 2;
-                enableBlocks = true;
-                enableUser = true;
-                showEpisodeNumber = true;
-                fields = [
-                  "movies"
-                  "series"
-                  "episodes"
+                type = "customapi";
+                url = "https://silo.${baseFacts.domainName}/api/v2/admin/stats?refresh=false";
+                headers = {
+                  "User-Agent" = "homepage-dashboard";
+                  "Authorization" = "Bearer {{HOMEPAGE_VAR_SILO_TOKEN}}";
+                };
+                refreshInterval = 60000;
+                mappings = [
+                  {
+                    field = "active_streams";
+                    label = "Active Streams";
+                    format = "text";
+                  }
+                  {
+                    field = "total_movies";
+                    label = "Movies";
+                    format = "text";
+                  }
+                  {
+                    field = "total_shows";
+                    label = "Shows";
+                    format = "text";
+                  }
                 ];
-                url = "https://jellyfin.${baseFacts.domainName}";
-                key = "{{HOMEPAGE_VAR_JELLYFIN_TOKEN}}";
               };
             };
           }
