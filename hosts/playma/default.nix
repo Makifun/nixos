@@ -16,6 +16,7 @@
     ./apps/rclone-extra.nix
     ./apps/plex.nix
     ./apps/plex-trash.nix
+    ./apps/silo.nix
     #./apps/jellyfin.nix
   ];
   systemd.tmpfiles.rules = [
