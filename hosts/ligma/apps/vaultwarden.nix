@@ -9,7 +9,7 @@ let
   vaultwardenPort = 8310;
   vaultwardenBase = "/${hostname}/${hostname}/vaultwarden";
   # renovate: datasource=docker depName=vaultwarden/server
-  vaultwardenTag = "1.37.5";
+  vaultwardenTag = "1.38.0";
 in
 {
   # vaultwarden_env: |
