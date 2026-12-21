@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-21
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `sops-nix` | `c60841d5` (2026-12-05) | `031cadb3` (2026-12-08) | [diff](https://github.com/Mic92/sops-nix/compare/c60841d57ffe90c58b845298e873b63cca15afdd...031cadb3ecf121a36c6808fd920bc7475e4215e7) |
+
+### Package versions
+
+_No version changes._
+
 ## 2026-12-20
 
 _Only transitive/non-GitHub inputs changed — see `flake.lock` diff._
