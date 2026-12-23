@@ -13,7 +13,7 @@ let
   # renovate: datasource=docker depName=mongo versioning=semver
   mongoTag = "8.2.6";
   # renovate: datasource=docker depName=linuxserver/unifi-network-application
-  unifiTag = "10.6.109";
+  unifiTag = "10.6.111";
 
   # UniFi sends CEF embedded in BSD syslog WITHOUT a <priority> field.
   # Alloy's loki.source.syslog rejects any message not starting with '<'.
