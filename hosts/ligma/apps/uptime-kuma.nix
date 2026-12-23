@@ -154,7 +154,6 @@ let
     seerr = sugmaApp "Seerr" "seerr" "/api/v1/status" { };
     sonarr = sugmaApp "Sonarr" "sonarr" "/api/v3/system/status" (code "401");
     sonarr4k = sugmaApp "Sonarr 4K" "sonarr4k" "/api/v3/system/status" (code "401");
-    sportarr = sugmaApp "Sportarr" "sportarr" "/api/v1/system/status" (code "401");
     tracearr = sugmaApp "Tracearr" "tracearr" "/health" { };
     trawl = sugmaApp "Trawl" "trawl" "/health" { };
     unpackerr = sugmaApp "Unpackerr" "unpackerr-metrics" "/metrics" { };
