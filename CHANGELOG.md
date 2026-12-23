@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-23
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `disko` | `3e14a268` (2026-12-21) | `2e99380b` (2026-12-22) | [diff](https://github.com/nix-community/disko/compare/3e14a26897708a94c42a5ffdf1a5b5b20a46138f...2e99380b326b8007a24c3ab27551a9de8c652e1c) |
+
+### Package versions
+
+_No version changes._
+
 ## 2026-12-22
 
 ### Flake inputs
