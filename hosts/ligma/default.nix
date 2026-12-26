@@ -30,7 +30,6 @@
     ./apps/pve-exporter.nix
     ./apps/traefik-backrest-ligma.nix
     ./apps/traefik-backrest-playma.nix
-    #./apps/traefik-jellyfin-playma.nix
     ./apps/traefik-rclone-playma.nix
     ./apps/traefik-silo-playma.nix
     ./apps/traefik-technitium.nix
