@@ -1,5 +1,35 @@
 # Changelog
 
+## 2026-12-26
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `nixpkgs` | `23bf3288` (2026-12-16) | `cdaea047` (2026-12-24) | [diff](https://github.com/nixos/nixpkgs/compare/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6...cdaea047fcab9e534ffff5011e32872ec500665d) |
+
+### Package versions
+
+| Package | Before | After |
+|---------|--------|-------|
+| `audit` | 4.2.1 | 4.2.2 |
+| `bind` | 9.20.31 | 9.20.32 |
+| `cryptsetup` | 2.8.8 | 2.8.9 |
+| `curl` | 8.23.0 | 8.24.0 |
+| `dbus` | 1.16.4 | 1.16.6 |
+| `gawk` | 5.4.1 | 5.4.2 |
+| `getconf-glibc` | 2.44-79 | 2.44-94 |
+| `getent-glibc` | 2.44-79 | 2.44-94 |
+| `glibc` | 2.44-79 | 2.44-94 |
+| `glibc-locales` | 2.44-79 | 2.44-94 |
+| `grafana` | 13.4.0 | 13.4.1 |
+| `kmod` | 31 | 34.2 |
+| `linux-pam` | 1.7.3 | 1.7.4 |
+| `man-db` | 2.13.1 | 2.13.3 |
+| `nano` | 9.3 | 9.4 |
+| `nix` | 2.35.6 | 2.35.6+1 |
+| `python3` | 3.14.10 | 3.14.11 |
+
 ## 2026-12-25
 
 _Only transitive/non-GitHub inputs changed — see `flake.lock` diff._
