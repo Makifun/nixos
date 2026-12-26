@@ -10,6 +10,16 @@
       builtins.attrNames (builtins.readDir ./.)
     )
   );
+  # Workaround for https://github.com/NixOS/nixpkgs/issues/607229
+  nixpkgs.overlays = [
+    (final: prev: {
+      python3 = prev.python3 // {
+        doc = prev.python3.doc.overrideAttrs (old: {
+          preBuildSphinx = "ln -s Doc/tools tools";
+        });
+      };
+    })
+  ];
   time.timeZone = "Europe/Stockholm";
   nix = {
     settings = {
