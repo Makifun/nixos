@@ -83,7 +83,7 @@ in
       FILE__SILO_OIDC_CLIENT_SECRET = "/run/secrets/oidc-client-secret";
       SILO_CONFIG_FILE = "/etc/silo-deployment.yaml";
       SILO_PUBLIC_URL = siloUrl;
-      SILO_TRUSTED_PROXIES = "${hosts.ligma}/32,127.0.0.1/32";
+      SILO_TRUSTED_PROXIES = "${hosts.opnsense}/32,${hosts.ligma}/32,127.0.0.1/32";
       SILO_SIGNUP_ENABLED = "false";
       SILO_JELLYFIN_ENABLED = "false";
       SILO_AUDIOBOOKSHELF_ENABLED = "false";
