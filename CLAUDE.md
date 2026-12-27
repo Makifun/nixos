@@ -14,7 +14,7 @@ homelab repo (`vault/`); start with the `nixos repo` note there.
 NixOS flake for the homelab hosts:
 
 - **ligma** — main services host (Traefik, Authentik, Forgejo, monitoring, and more).
-- **playma** — media host (Plex, Jellyfin, rclone `/cloud` mount, Samba).
+- **playma** — media host (Plex, Silo, rclone `/cloud` mount, Samba).
 - **minimaliso** — install ISO.
 
 Root `/` is tmpfs on every host (impermanence). Persistent state must be
@@ -60,7 +60,7 @@ sops hosts/<host>/secrets.yaml    # edit a host's secrets
   a `hosts/ligma/apps/traefik-<app>-<host>.nix` route, and its port on that
   host is opened only to ligma via `networking.firewall.extraInputRules`.
 - Authentik forwardAuth is the default for web apps. Apps with their own
-  OIDC login (Jellyfin, Gotify, Beszel, Technitium) have no forwardAuth.
+  OIDC login (Silo, Gotify, Beszel, Technitium) have no forwardAuth.
 
 ## Renovate
 
@@ -77,7 +77,7 @@ in
 An annotation above a full `image = "registry/name:tag"` line is silently
 skipped. Pull LinuxServer images from Docker Hub, not `lscr.io`.
 `linuxserver/*` images need a `versioning` rule in
-`renovate.json` when their tag format isn't `x.y.z` (see plex and jellyfin).
+`renovate.json` when their tag format isn't `x.y.z` (see `plex`).
 
 An image without an `org.opencontainers.image.source` label gets no release
 notes. Set `sourceUrl` in a package rule. A source host whose name does not
