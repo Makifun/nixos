@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-27
+
+_Only transitive/non-GitHub inputs changed — see `flake.lock` diff._
+
+### Package versions
+
+_No version changes._
+
 ## 2026-12-26
 
 ### Flake inputs
