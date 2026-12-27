@@ -86,6 +86,8 @@ in
       SILO_TRUSTED_PROXIES = "${hosts.opnsense}/32,${hosts.ligma}/32,127.0.0.1/32";
       SILO_SIGNUP_ENABLED = "false";
       SILO_JELLYFIN_ENABLED = "true";
+      SILO_JELLYFIN_PUBLIC_URL = "https://silofin.${baseFacts.domainName}";
+      SILO_JELLYFIN_SERVER_NAME = "Silofin";
       SILO_AUDIOBOOKSHELF_ENABLED = "false";
       SILO_LAN_DISCOVERY = "true";
       SILO_NET_TCP_CONGESTION = "off";
