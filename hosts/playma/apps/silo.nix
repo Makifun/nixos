@@ -112,5 +112,6 @@ in
   # Web/API only via ligma's Traefik.
   networking.firewall.extraInputRules = ''
     tcp dport 8095 ip saddr ${hosts.ligma}/32 accept comment "Silo from ligma"
+    tcp dport 8096 ip saddr ${hosts.ligma}/32 accept comment "Silofin from ligma"
   '';
 }
