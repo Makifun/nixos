@@ -678,9 +678,9 @@
             };
           }
           {
-            "KasmCord" = {
+            "Discord" = {
               icon = "/images/discord.png";
-              href = "https://kasmcord.${baseFacts.domainName}";
+              href = "https://discord.${baseFacts.domainName}";
               namespace = "kasmcord";
               app = "kasmcord";
             };

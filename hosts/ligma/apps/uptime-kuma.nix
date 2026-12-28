@@ -138,7 +138,7 @@ let
     hubble = outpost "sugma" "Hubble" "hubble";
     drpp = outpost "sugma" "DRPP" "drpp";
     drps = outpost "sugma" "DRPS" "drps";
-    kasmcord = outpost "sugma" "Kasmcord" "kasmcord";
+    discord = outpost "sugma" "Discord" "discord";
     mediainfo = outpost "sugma" "MediaInfo" "mediainfo";
     miniflux = sugmaApp "Miniflux" "miniflux" "/v1/version" (code "401");
     nzbget = sugmaApp "NZBGet" "nzbget" "/jsonrpc" (code "401");
