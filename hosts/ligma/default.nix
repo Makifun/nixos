@@ -30,6 +30,8 @@
     ./apps/pve-exporter.nix
     ./apps/traefik-backrest-ligma.nix
     ./apps/traefik-backrest-playma.nix
+    ./apps/traefik-drpp-sugma.nix
+    ./apps/traefik-drps-sugma.nix
     ./apps/traefik-rclone-playma.nix
     ./apps/traefik-silo-playma.nix
     ./apps/traefik-silofin-playma.nix

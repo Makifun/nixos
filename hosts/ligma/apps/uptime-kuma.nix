@@ -136,6 +136,8 @@ let
     havc = outpost "sugma" "HA Version Control" "havc";
     homeassistant = sugmaApp "Home Assistant" "homeassistant" "/manifest.json" { };
     hubble = outpost "sugma" "Hubble" "hubble";
+    drpp = outpost "sugma" "DRPP" "drpp";
+    drps = outpost "sugma" "DRPS" "drps";
     kasmcord = outpost "sugma" "Kasmcord" "kasmcord";
     mediainfo = outpost "sugma" "MediaInfo" "mediainfo";
     miniflux = sugmaApp "Miniflux" "miniflux" "/v1/version" (code "401");
