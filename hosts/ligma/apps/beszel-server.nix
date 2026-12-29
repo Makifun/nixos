@@ -9,7 +9,7 @@ let
   beszelPort = 8095;
   beszelBase = "/${hostname}/${hostname}/beszel";
   # renovate: datasource=docker depName=henrygd/beszel
-  beszelTag = "0.21.2";
+  beszelTag = "0.22.0";
 in
 {
   sops.secrets.beszel_heartbeat_url = {
