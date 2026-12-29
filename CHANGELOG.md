@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-29
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `nixpkgs` | `cdaea047` (2026-12-24) | `08188e72` (2026-12-26) | [diff](https://github.com/nixos/nixpkgs/compare/cdaea047fcab9e534ffff5011e32872ec500665d...08188e72276848880a783b2a36619fe3766f3173) |
+
+### Package versions
+
+| Package | Before | After |
+|---------|--------|-------|
+| `bootvine` | 0.5.0 | 0.6.0 |
+| `screen` | 5.0.3 | 5.0.4 |
+
 ## 2026-12-27
 
 _Only transitive/non-GitHub inputs changed — see `flake.lock` diff._
