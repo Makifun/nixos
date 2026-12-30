@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-30
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `nixpkgs` | `08188e72` (2026-12-26) | `c4761e97` (2026-12-28) | [diff](https://github.com/nixos/nixpkgs/compare/08188e72276848880a783b2a36619fe3766f3173...c4761e97a7a1219b83355ea42658cecc5f6d9b40) |
+
+### Package versions
+
+_No version changes._
+
 ## 2026-12-29
 
 ### Flake inputs
