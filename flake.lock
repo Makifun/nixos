@@ -18,11 +18,11 @@
         "rev": "9478f1d8cacd2559ee7ce996f9a8a66780d06d50",
         "revCount": 320,
         "type": "git",
-        "url": "https://codeberg.org/wvhulle/bootvine"
+        "url": "https://github.com/Makifun/bootvine-mirror"
       },
       "original": {
         "type": "git",
-        "url": "https://codeberg.org/wvhulle/bootvine"
+        "url": "https://github.com/Makifun/bootvine-mirror"
       }
     },
     "crane": {
