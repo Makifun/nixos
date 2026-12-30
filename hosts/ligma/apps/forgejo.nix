@@ -100,7 +100,7 @@ in
       };
 
       migrations = {
-        ALLOWED_DOMAINS = "github.com, *.github.com, *.githubusercontent.com, *.${baseFacts.domainName}";
+        ALLOWED_DOMAINS = "github.com, *.github.com, *.githubusercontent.com, *.${baseFacts.domainName}, codeberg.org, *.codeberg.org";
       };
     };
   };
