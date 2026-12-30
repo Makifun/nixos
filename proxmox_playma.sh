@@ -1,8 +1,8 @@
 #!/bin/zsh
 ID=999
 NAME="playma"
-RAM_MIN=6144
-RAM_MAX=6144
+RAM_MIN=8192
+RAM_MAX=10240
 CPU=2
 MAC="3E:91:5C:2D:88:7E"
 ORDER=5
@@ -27,7 +27,7 @@ qm create $ID \
   --net0 virtio=$MAC,bridge=vmbr0,queues=2 \
   --scsihw virtio-scsi-single \
   --scsi0 wdblacksn850x:50,discard=on,iothread=1,ssd=1,serial=nixos,backup=0 \
-  --scsi1 wdblacksn850x:100,discard=on,iothread=1,ssd=1,serial=playma \
+  --scsi1 wdblacksn850x:100,discard=on,iothread=1,ssd=1,serial=$NAME \
   --scsi2 evo860:50,discard=on,iothread=1,ssd=1,serial=transcode,backup=0 \
   --scsi3 evo850:200,discard=on,iothread=1,ssd=1,serial=cache,backup=0 \
   --efidisk0 wdblacksn850x:4,efitype=4m \
