@@ -903,6 +903,26 @@
             };
           }
           {
+            "Beszel Proxmoxifun" = {
+              icon = "/images/beszel.svg";
+              href = "https://beszel.${baseFacts.domainName}";
+              widget = {
+                type = "beszel";
+                fields = [
+                  "cpu"
+                  "memory"
+                  "disk"
+                  "network"
+                ];
+                url = "https://beszel.${baseFacts.domainName}";
+                username = "{{HOMEPAGE_VAR_BESZEL_USERNAME}}";
+                password = "{{HOMEPAGE_VAR_BESZEL_PASSWORD}}";
+                systemId = "{{HOMEPAGE_VAR_BESZEL_SYSTEMID_PROXMOXIFUN}}";
+                version = 2;
+              };
+            };
+          }
+          {
             "Beszel Ligma" = {
               icon = "/images/beszel.svg";
               href = "https://beszel.${baseFacts.domainName}";
