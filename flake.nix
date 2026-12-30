@@ -1,7 +1,7 @@
 {
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-    bootvine.url = "git+https://codeberg.org/wvhulle/bootvine";
+    bootvine.url = "git+https://github.com/Makifun/bootvine-mirror";
     bootvine.inputs.nixpkgs.follows = "nixpkgs";
     disko.url = "github:nix-community/disko";
     disko.inputs.nixpkgs.follows = "nixpkgs";
