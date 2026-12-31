@@ -1,6 +1,7 @@
 {
   baseFacts,
   config,
+  hermesPackage,
   hosts,
   lib,
   pkgs,
@@ -32,6 +33,7 @@ in
 
   services.hermes-agent = {
     enable = true;
+    package = hermesPackage;
     addToSystemPackages = true;
     stateDir = "/slopma/slopma/hermes";
     workingDirectory = "/slopma/slopma/hermes/workspace";

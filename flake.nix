@@ -56,11 +56,16 @@
         sugmaGW = "10.10.10.30";
         sugmaVIP = "10.10.10.29";
       };
+      hermesPackage = import ./packages/hermes-agent.nix {
+        inherit nixpkgs hermes-agent system;
+      };
       mkSystem =
         modules:
         nixpkgs.lib.nixosSystem {
           inherit system;
-          specialArgs = { inherit baseFacts hosts; };
+          specialArgs = {
+            inherit baseFacts hosts hermesPackage;
+          };
           modules = defaultModules ++ modules;
         };
     in
