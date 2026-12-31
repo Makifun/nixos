@@ -4,7 +4,7 @@ keys:
   - &hosts_playma age18x48ucxzdqz43zs0yseyqgemreqw6ens35kzqnzy6svfsrql7urq6h9g02
   - &hosts_storma age17sf0mrvnnhcvutnjf45m8d360y0e8kmgzvfzt67lflh5hmrd758s4ekn8c
   # Placeholder until the VM is installed; sops_refresh_key.sh replaces it.
-  - &hosts_slopma age18x48ucxzdqz43zs0yseyqgemreqw6ens35kzqnzy6svfsrql7urq6h9g02
+  - &hosts_slopma age1n2vkcp4dpqzfg8acwwvqxnhat088pmljlc4lc42tj7emcgg0lvzqp0epap
 creation_rules:
   - path_regex: ^common/secrets\.yaml$
     key_groups:
