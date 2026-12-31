@@ -10,7 +10,6 @@
     (modulesPath + "/profiles/qemu-guest.nix")
     ./disko-config.nix
     ../../common
-    ./apps/backrest-extra.nix
     ./apps/hermes-agent.nix
   ];
   networking = {

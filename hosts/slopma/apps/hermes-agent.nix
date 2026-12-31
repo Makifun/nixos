@@ -22,8 +22,8 @@ in
   };
 
   systemd.tmpfiles.rules = [
-    "d '/slopma/hermes' 2770 hermes hermes - -"
-    "d '/slopma/hermes/output' 2770 hermes hermes - -"
+    "d '/slopma/slopma/hermes' 2770 hermes hermes - -"
+    "d '/slopma/slopma/hermes/output' 2770 hermes hermes - -"
   ];
 
   networking.firewall.extraInputRules = ''
@@ -33,8 +33,8 @@ in
   services.hermes-agent = {
     enable = true;
     addToSystemPackages = true;
-    stateDir = "/slopma/hermes";
-    workingDirectory = "/slopma/hermes/workspace";
+    stateDir = "/slopma/slopma/hermes";
+    workingDirectory = "/slopma/slopma/hermes/workspace";
     environmentFiles = [ config.sops.secrets.hermes-env.path ];
     extraPackages = [
       pkgs.agent-browser
@@ -49,19 +49,19 @@ in
       };
       timezone = baseFacts.timeZone;
       toolsets = [
-        "terminal"
-        "file"
-        "web"
         "browser"
-        "skills"
-        "memory"
-        "session_search"
         "clarify"
         "code_execution"
-        "delegation"
-        "kanban"
         "cronjob"
+        "delegation"
+        "file"
+        "kanban"
+        "memory"
+        "session_search"
+        "skills"
+        "terminal"
         "todo"
+        "web"
       ];
 
       terminal = {
@@ -77,7 +77,7 @@ in
         container_persistent = true;
         docker_persist_across_processes = true;
         docker_orphan_reaper = true;
-        docker_volumes = [ "/slopma/hermes/output:/output" ];
+        docker_volumes = [ "/slopma/slopma/hermes/output:/output" ];
         docker_extra_args = [
           "--userns=host"
           "--network=pasta:-4,-a,10.0.2.100,-n,24,-g,10.0.2.2,--map-host-loopback,none,--map-guest-addr,none,--dns-host,${hosts.technitium}"

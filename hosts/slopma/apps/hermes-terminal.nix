@@ -42,7 +42,7 @@ in
   services.hermes-agent.environment.HERMES_DOCKER_BINARY = lib.getExe podmanRemote;
   systemd.services.hermes-agent = {
     environment.HERMES_DOCKER_BINARY = lib.getExe podmanRemote;
-    unitConfig.RequiresMountsFor = "/slopma";
+    unitConfig.RequiresMountsFor = "/slopma/slopma";
   };
 
   systemd.user.sockets.hermes-podman = {
@@ -81,7 +81,7 @@ in
     ];
     before = [ "hermes-agent.service" ];
     requiredBy = [ "hermes-agent.service" ];
-    unitConfig.RequiresMountsFor = "/slopma";
+    unitConfig.RequiresMountsFor = "/slopma/slopma";
     environment = {
       HOME = cfg.stateDir;
       XDG_RUNTIME_DIR = runtimeDir;

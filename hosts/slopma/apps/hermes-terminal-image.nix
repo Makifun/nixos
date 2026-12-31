@@ -4,35 +4,35 @@ let
     name = "hermes-terminal-root";
     paths = with pkgs; [
       bashInteractive
-      coreutils
-      findutils
-      gnugrep
-      gnused
-      gawk
-      gnutar
-      gzip
-      bzip2
-      xz
-      which
-      procps
-      less
-      file
-      curl
-      wget
-      git
-      openssh
-      gh
-      jq
-      ripgrep
-      fd
       bat
-      python3
-      nodejs
+      bzip2
       cacert
-      iproute2
+      coreutils
+      curl
       dnsutils
       dockerTools.fakeNss
+      fd
+      file
+      findutils
+      gawk
       getent
+      gh
+      git
+      gnugrep
+      gnused
+      gnutar
+      gzip
+      iproute2
+      jq
+      less
+      nodejs
+      openssh
+      procps
+      python3
+      ripgrep
+      wget
+      which
+      xz
     ];
     pathsToLink = [
       "/bin"
