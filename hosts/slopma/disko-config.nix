@@ -41,7 +41,7 @@
           };
         };
       };
-      # 50 G SSD (scsi1, serial=slopma) — all app data
+      # 100 G SSD (scsi1, serial=slopma) — all app data
       slopma = {
         type = "disk";
         device = "/dev/disk/by-id/scsi-0QEMU_QEMU_HARDDISK_drive-scsi1";
