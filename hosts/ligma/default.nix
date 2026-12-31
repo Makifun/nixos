@@ -34,6 +34,7 @@
     ./apps/traefik-silo-playma.nix
     ./apps/traefik-silofin-playma.nix
     ./apps/traefik-technitium.nix
+    ./apps/traefik-hermes-slopma.nix
     ./apps/traefik.nix
     ./apps/unifi.nix
     ./apps/uptime-kuma.nix

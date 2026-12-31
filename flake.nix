@@ -7,6 +7,10 @@
     disko.inputs.nixpkgs.follows = "nixpkgs";
     impermanence.url = "github:nix-community/impermanence";
     sops-nix.url = "github:Mic92/sops-nix";
+    hermes-agent = {
+      url = "github:NousResearch/hermes-agent";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -16,6 +20,7 @@
       disko,
       impermanence,
       sops-nix,
+      hermes-agent,
       ...
     }:
     let
@@ -42,6 +47,7 @@
         technitium = "10.10.10.3";
         # nixos
         ligma = "10.10.10.13";
+        slopma = "10.10.10.14";
         playma = "10.10.10.15";
         # sugma
         sugma01 = "10.10.10.26";
@@ -61,6 +67,10 @@
     {
       nixosConfigurations = {
         ligma = mkSystem [ ./hosts/ligma ];
+        slopma = mkSystem [
+          hermes-agent.nixosModules.default
+          ./hosts/slopma
+        ];
         playma = mkSystem [ ./hosts/playma ];
         minimaliso = nixpkgs.lib.nixosSystem {
           inherit system;
