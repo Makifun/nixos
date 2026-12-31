@@ -2,8 +2,6 @@ keys:
   - &makifun age100c08p2hlc5vw258ug23wg4p5z7c99j4w30rayjyj5avtrfeegjqk9ylmk
   - &hosts_ligma age1xfz2m2x6qffpyl7kgcgvgfhuxkefcl9zf3d9ds0mrdu0r32ny3aqgcx6mh
   - &hosts_playma age18x48ucxzdqz43zs0yseyqgemreqw6ens35kzqnzy6svfsrql7urq6h9g02
-  - &hosts_storma age17sf0mrvnnhcvutnjf45m8d360y0e8kmgzvfzt67lflh5hmrd758s4ekn8c
-  # Placeholder until the VM is installed; sops_refresh_key.sh replaces it.
   - &hosts_slopma age1n2vkcp4dpqzfg8acwwvqxnhat088pmljlc4lc42tj7emcgg0lvzqp0epap
 creation_rules:
   - path_regex: ^common/secrets\.yaml$
@@ -12,7 +10,6 @@ creation_rules:
           - *makifun
           - *hosts_ligma
           - *hosts_playma
-          - *hosts_storma
           - *hosts_slopma
   - path_regex: ^hosts/ligma/secrets\.yaml$
     key_groups:
@@ -24,11 +21,6 @@ creation_rules:
       - age:
           - *makifun
           - *hosts_playma
-  - path_regex: ^hosts/storma/secrets\.yaml$
-    key_groups:
-      - age:
-          - *makifun
-          - *hosts_storma
   - path_regex: ^hosts/slopma/secrets\.yaml$
     key_groups:
       - age:
