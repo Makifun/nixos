@@ -1,5 +1,18 @@
 # Changelog
 
+## 2027-01-01
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `disko` | `2e99380b` (2026-12-22) | `8eca3aab` (2026-12-31) | [diff](https://github.com/nix-community/disko/compare/2e99380b326b8007a24c3ab27551a9de8c652e1c...8eca3aab851775a085ffac33064f23d25af1ae5d) |
+| `hermes-agent` | `842d35c6` (2026-12-31) | `35e69ba5` (2027-01-01) | [diff](https://github.com/NousResearch/hermes-agent/compare/842d35c630aa74cc399569aeb6eaa4bb737877f8...35e69ba55ea16cbb78b733b192970769316d741a) |
+
+### Package versions
+
+_No version changes._
+
 ## 2026-12-30
 
 ### Flake inputs
