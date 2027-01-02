@@ -10,6 +10,7 @@ let
   terminal = import ./hermes-terminal-image.nix { inherit pkgs; };
   userManager = "user@${toString hermesUid}.service";
   runtimeDir = "/run/user/${toString hermesUid}";
+  tmpDir = "${cfg.stateDir}/tmp";
   podman = lib.getExe config.virtualisation.podman.package;
   podmanRemote = pkgs.writeShellScriptBin "hermes-podman" ''
     exec ${podman} --remote --url unix://${runtimeDir}/hermes-podman.sock "$@"
@@ -39,6 +40,10 @@ in
 
   environment.systemPackages = [ podmanRemote ];
 
+  systemd.tmpfiles.rules = [
+    "d '${tmpDir}' 0700 hermes hermes - -"
+  ];
+
   services.hermes-agent.environment.HERMES_DOCKER_BINARY = lib.getExe podmanRemote;
   systemd.services.hermes-agent = {
     environment.HERMES_DOCKER_BINARY = lib.getExe podmanRemote;
@@ -60,7 +65,10 @@ in
     unitConfig.ConditionUser = "hermes";
     requires = [ "hermes-podman.socket" ];
     after = [ "hermes-podman.socket" ];
-    environment.HOME = cfg.stateDir;
+    environment = {
+      HOME = cfg.stateDir;
+      TMPDIR = tmpDir;
+    };
     serviceConfig = {
       Type = "exec";
       ExecStart = "${podman} system service --time=0";
@@ -84,6 +92,7 @@ in
     unitConfig.RequiresMountsFor = "/slopma/slopma";
     environment = {
       HOME = cfg.stateDir;
+      TMPDIR = tmpDir;
       XDG_RUNTIME_DIR = runtimeDir;
       DBUS_SESSION_BUS_ADDRESS = "unix:path=${runtimeDir}/bus";
     };
