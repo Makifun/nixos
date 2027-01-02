@@ -72,6 +72,12 @@ let
       'root:x:0:0:root:/root:/bin/bash' \
       'nobody:x:65534:65534:nobody:/var/empty:/bin/sh' \
       > etc/passwd
+
+    # HTTPS git auth via the GH_TOKEN forwarded by the Hermes terminal settings.
+    printf '%s\n' \
+      '[credential "https://github.com"]' \
+      '  helper = !/bin/gh auth git-credential' \
+      > etc/gitconfig
   '';
   config = {
     Cmd = [ "/bin/bash" ];

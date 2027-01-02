@@ -79,7 +79,11 @@ in
         container_persistent = true;
         docker_persist_across_processes = true;
         docker_orphan_reaper = true;
-        docker_volumes = [ "/slopma/slopma/hermes/output:/output" ];
+        docker_volumes = [
+          "/slopma/slopma/hermes/output:/output"
+          "/slopma/slopma/hermes/workspace:/workspace"
+        ];
+        docker_forward_env = [ "GH_TOKEN" ];
         docker_extra_args = [
           "--userns=host"
           "--network=pasta:-4,-a,10.0.2.100,-n,24,-g,10.0.2.2,--map-host-loopback,none,--map-guest-addr,none,--dns-host,${hosts.technitium}"
