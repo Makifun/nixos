@@ -1,5 +1,21 @@
 # Changelog
 
+## 2027-01-02
+
+### Flake inputs
+
+| Input | Before | After | |
+|-------|--------|-------|---|
+| `hermes-agent` | `35e69ba5` (2027-01-01) | `c50cac7b` (2027-01-02) | [diff](https://github.com/NousResearch/hermes-agent/compare/35e69ba55ea16cbb78b733b192970769316d741a...c50cac7b30b1ebfe0d4daa2f9081140c0cf82592) |
+| `nixpkgs` | `0a961f2b` (2026-12-29) | `11059ad8` (2026-12-31) | [diff](https://github.com/nixos/nixpkgs/compare/0a961f2ba865a8881a7689536f72d7a37a9b0c9b...11059ad89cac3bcc4be50a035eeceb52e0545eec) |
+
+### Package versions
+
+| Package | Before | After |
+|---------|--------|-------|
+| `bootvine` | 0.6.0 | 0.7.0 |
+| `vim` | 9.2.1252 | 9.2.1628 |
+
 ## 2027-01-01
 
 ### Flake inputs
