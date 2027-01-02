@@ -1,4 +1,5 @@
 {
+  baseFacts,
   config,
   lib,
   pkgs,
@@ -7,7 +8,10 @@
 let
   hermesUid = 999;
   cfg = config.services.hermes-agent;
-  terminal = import ./hermes-terminal-image.nix { inherit pkgs; };
+  terminal = import ./hermes-terminal-image.nix {
+    inherit pkgs;
+    inherit (baseFacts) domainName userName;
+  };
   userManager = "user@${toString hermesUid}.service";
   runtimeDir = "/run/user/${toString hermesUid}";
   tmpDir = "${cfg.stateDir}/tmp";

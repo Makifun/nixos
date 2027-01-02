@@ -8,7 +8,10 @@
   ...
 }:
 let
-  terminal = import ./hermes-terminal-image.nix { inherit pkgs; };
+  terminal = import ./hermes-terminal-image.nix {
+    inherit pkgs;
+    inherit (baseFacts) domainName userName;
+  };
 in
 {
   imports = [ ./hermes-terminal.nix ];
@@ -83,7 +86,10 @@ in
           "/slopma/slopma/hermes/output:/output"
           "/slopma/slopma/hermes/workspace:/workspace"
         ];
-        docker_forward_env = [ "GH_TOKEN" ];
+        docker_forward_env = [
+          "GH_TOKEN"
+          "FORGEJO_TOKEN"
+        ];
         docker_extra_args = [
           "--userns=host"
           "--network=pasta:-4,-a,10.0.2.100,-n,24,-g,10.0.2.2,--map-host-loopback,none,--map-guest-addr,none,--dns-host,${hosts.technitium}"
