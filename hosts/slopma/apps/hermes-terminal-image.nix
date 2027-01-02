@@ -1,4 +1,8 @@
-{ pkgs }:
+{
+  pkgs,
+  domainName,
+  userName,
+}:
 let
   root = pkgs.buildEnv {
     name = "hermes-terminal-root";
@@ -53,31 +57,42 @@ let
     ];
   };
   extraCommands = ''
-    mkdir -p tmp workspace root usr
-    chmod 1777 tmp
-    ln -s /bin usr/bin
+        mkdir -p tmp workspace root usr
+        chmod 1777 tmp
+        ln -s /bin usr/bin
 
-    # Single-user Nix state and config; the container runs as root.
-    mkdir -p etc/nix nix/var/nix/db nix/var/nix/gcroots nix/var/nix/profiles
-    printf '%s\n' \
-      'experimental-features = nix-command flakes' \
-      'build-users-group =' \
-      'sandbox = false' \
-      'filter-syscalls = false' \
-      > etc/nix/nix.conf
+        # Single-user Nix state and config; the container runs as root.
+        mkdir -p etc/nix nix/var/nix/db nix/var/nix/gcroots nix/var/nix/profiles
+        printf '%s\n' \
+          'experimental-features = nix-command flakes' \
+          'build-users-group =' \
+          'sandbox = false' \
+          'filter-syscalls = false' \
+          > etc/nix/nix.conf
 
-    # fakeNss points root at /var/empty; give it the writable /root.
-    rm -f etc/passwd
-    printf '%s\n' \
-      'root:x:0:0:root:/root:/bin/bash' \
-      'nobody:x:65534:65534:nobody:/var/empty:/bin/sh' \
-      > etc/passwd
+        # fakeNss points root at /var/empty; give it the writable /root.
+        rm -f etc/passwd
+        printf '%s\n' \
+          'root:x:0:0:root:/root:/bin/bash' \
+          'nobody:x:65534:65534:nobody:/var/empty:/bin/sh' \
+          > etc/passwd
 
-    # HTTPS git auth via the GH_TOKEN forwarded by the Hermes terminal settings.
-    printf '%s\n' \
-      '[credential "https://github.com"]' \
-      '  helper = !/bin/gh auth git-credential' \
-      > etc/gitconfig
+        # Forgejo HTTPS auth using the FORGEJO_TOKEN forwarded by the terminal settings.
+        cat > bin/git-credential-forgejo <<'EOF'
+    #!/bin/sh
+    [ "$1" = get ] || exit 0
+    [ -n "$FORGEJO_TOKEN" ] || exit 0
+    printf 'username=%s\npassword=%s\n' '${userName}' "$FORGEJO_TOKEN"
+    EOF
+        chmod +x bin/git-credential-forgejo
+
+        # HTTPS git auth for GitHub (gh credential helper) and Forgejo (token helper).
+        printf '%s\n' \
+          '[credential "https://github.com"]' \
+          '  helper = !/bin/gh auth git-credential' \
+          "[credential \"https://git.${domainName}\"]" \
+          '  helper = /bin/git-credential-forgejo' \
+          > etc/gitconfig
   '';
   config = {
     Cmd = [ "/bin/bash" ];
